@@ -1,8 +1,9 @@
 import React from 'react';
 import {Link} from  "react-router-dom"
+import '../styles/Navbar.css';
 export default function Navbar() {
     return (
-        <>
+        <> 
             <nav className="nav">
                     <div className="nav-brand">
                         <Link to="/">EventEasy</Link>

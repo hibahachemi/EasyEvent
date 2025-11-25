@@ -10,8 +10,6 @@ import './App.css';
 function App() {
   return (
     <>
-      <h2><strong>Welcome🤗</strong></h2>
-     
       <Router>
         <Navbar />
         <Routes>

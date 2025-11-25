@@ -1,0 +1,55 @@
+/* ====== NAVBAR GENERAL ====== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #548adb;
+  color: white;
+  height: 70px;
+}
+
+/* ====== LOGO ====== */
+.nav-brand a {
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #f4f4f4; /* jaune */
+  transition: 0.3s;
+}
+
+.nav-brand a:hover {
+  color: #fde047;
+}
+
+/* ====== LINKS ====== */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+}
