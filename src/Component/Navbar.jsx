@@ -1,22 +1,36 @@
 import React from 'react';
-import {Link} from  "react-router-dom"
+import { Link } from "react-router-dom";
 import '../styles/Navbar.css';
-export default function Navbar() {
+export default function Navbar({theme , setTheme}) {
+    const toggle_mode = () =>{
+        theme == 'light'? setTheme('dark'): setTheme('light');
+    }
+
+
     return (
-        <> 
-            <nav className="nav">
-                    <div className="nav-brand">
-                        <Link to="/">EventEasy</Link>
-                    </div>
-                    <ul className="nav-links">
-                        <li><Link to="/">Home</Link></li>
-                        <li><Link to="/events">Events</Link></li>
-                        <li><Link to="/formulaire">S'inscrire</Link></li>
-                    </ul>
-            </nav>
-        
+        <div className='navbar'>
+            <img src='/logoNav1.png' alt='' className='logo' />
+            <ul>
+
+                <li><strong>Schedule</strong></li>
+                <li><strong>CountdownTimer</strong></li>
+                <li><strong>Experts</strong></li>
+                
+            </ul>
+
+            <div>
+                <Link to="/Form">
+                    <button className="login-btn">Join Us</button>
+                </Link>
+            </div>
+            <img  onClick={()=>{toggle_mode()}} src="/iconDark.png" alt="" className='toggle-icon'/>
 
 
-        </>
+
+
+
+
+
+        </div>
     )
 }

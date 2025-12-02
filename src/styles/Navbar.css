@@ -1,55 +1,46 @@
-/* ====== NAVBAR GENERAL ====== */
-.nav {
+.navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
-  background-color: #548adb;
-  color: white;
-  height: 70px;
+  width : 100%;
+  background:#ffffff ;
+  padding: 15px 7%;
 }
-
-/* ====== LOGO ====== */
-.nav-brand a {
-  font-size: 26px;
-  font-weight: bold;
-  text-decoration: none;
-  color: #f4f4f4; /* jaune */
-  transition: 0.3s;
+.logo{
+  width: 160px;
+  cursor: pointer;
+  border-radius: 123px;
 }
-
-.nav-brand a:hover {
-  color: #fde047;
-}
-
-/* ====== LINKS ====== */
-.nav-links {
+ul{
+  flex:1;
   list-style: none;
-  display: flex;
-  gap: 30px;
+  text-align:center;
+
+}
+ul li {
+  display: inline-block;
+  margin: 10px 20px;
+  font-size:18px;
+  cursor: pointer;
+}
+.toggle-icon{
+  width: 50px;
+  cursor: pointer;
+  margin-left: 40px;
+
+
+}
+.login-btn {
+  padding: 8px 16px;
+  background: #cda2dc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-.nav-links a {
-  text-decoration: none;
-  color: white;
-  font-size: 18px;
-  transition: 0.3s;
+.login-btn:hover {
+  background: #181a25;
 }
 
-.nav-links a:hover {
-  color: #facc15;
-}
 
-/* ====== RESPONSIVE ====== */
-@media (max-width: 768px) {
-  .nav {
-    flex-direction: column;
-    padding: 20px;
-  }
-
-  .nav-links {
-    flex-direction: column;
-    gap: 15px;
-    margin-top: 10px;
-  }
-}
