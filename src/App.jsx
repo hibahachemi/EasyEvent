@@ -13,7 +13,7 @@ import './index.css';
 function App() {
   const [theme,setTheme] = useState('light');
   return (
-    <div class='container'>
+    <div class={`container ${theme}`}>
 
 
       <Router>

@@ -8,5 +8,9 @@
     width: 100vw;
     min-height: 100vh;
     background: rgb(247, 232, 253);
+    transition: 0,5s;
     
+}
+.container.dark{
+      background: #222;
 }

@@ -1,6 +1,12 @@
 import React from 'react';
 import { Link } from "react-router-dom";
 import '../styles/Navbar.css';
+import logo_light from '/logoNav1_light.png';
+import logo_dark from '/logoNav1_dark.png';
+import toogle_light from '/iconLight.png';
+import toogle_Dark from '/iconDark.png';
+
+
 export default function Navbar({theme , setTheme}) {
     const toggle_mode = () =>{
         theme == 'light'? setTheme('dark'): setTheme('light');
@@ -9,7 +15,7 @@ export default function Navbar({theme , setTheme}) {
 
     return (
         <div className='navbar'>
-            <img src='/logoNav1.png' alt='' className='logo' />
+            <img src={theme == 'light' ? logo_light : logo_dark} alt='' className='logo' />
             <ul>
 
                 <li><strong>Schedule</strong></li>
@@ -23,7 +29,7 @@ export default function Navbar({theme , setTheme}) {
                     <button className="login-btn">Join Us</button>
                 </Link>
             </div>
-            <img  onClick={()=>{toggle_mode()}} src="/iconDark.png" alt="" className='toggle-icon'/>
+            <img  onClick={()=>{toggle_mode()}} src={theme == 'light' ? toogle_light: toogle_Dark} alt="" className='toggle-icon'/>
 
 
 

@@ -19,7 +19,7 @@
     name: "Khalid",
     title:"SoftWare engineer",
     topic: "Next.js",
-    image: "/images/speaker3.jpg"
+    image: "/images/speaker3.jpg" 
   }
 ]
 export default function Speakers() {
